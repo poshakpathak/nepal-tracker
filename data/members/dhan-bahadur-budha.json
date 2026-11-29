@@ -626,6 +626,13 @@
    "status": "absent",
    "title": "Infrastructure Development Committee - Meeting 14",
    "scope": "committee"
+  },
+  {
+   "meeting": "ea04d041-a5df-4bc6-8e33-d39598b48169",
+   "date": "2026-11-30",
+   "status": "upcoming",
+   "title": "Infrastructure Development Committee - Meeting 15",
+   "scope": "committee"
   }
  ]
 }
