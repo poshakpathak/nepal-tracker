@@ -39,10 +39,10 @@
   },
   "committee": {
    "scope": "committee",
-   "percent": 71,
-   "total": 55,
+   "percent": 70,
+   "total": 56,
    "present": 39,
-   "absent": 16
+   "absent": 17
   }
  },
  "statements": [
@@ -839,6 +839,13 @@
    "date": "2026-11-17",
    "status": "present",
    "title": "भोटेकोशी एवम् कालीगण्डकी करिडोर विपद् सम्बन्धी अध्ययन तथा अनुगमन संसदीय विशेष समिति - Meeting 15",
+   "scope": "committee"
+  },
+  {
+   "meeting": "0a90a8b1-d517-4f6e-81d9-e2531c0b28c4",
+   "date": "2026-11-30",
+   "status": "absent",
+   "title": "भोटेकोशी एवम् कालीगण्डकी करिडोर विपद् सम्बन्धी अध्ययन तथा अनुगमन संसदीय विशेष समिति - Meeting 16",
    "scope": "committee"
   }
  ]

@@ -31,9 +31,9 @@
   },
   "committee": {
    "scope": "committee",
-   "percent": 75,
-   "total": 8,
-   "present": 6,
+   "percent": 78,
+   "total": 9,
+   "present": 7,
    "absent": 2
   }
  },
@@ -648,7 +648,7 @@
   {
    "meeting": "ea04d041-a5df-4bc6-8e33-d39598b48169",
    "date": "2026-11-30",
-   "status": "upcoming",
+   "status": "present",
    "title": "Infrastructure Development Committee - Meeting 15",
    "scope": "committee"
   }

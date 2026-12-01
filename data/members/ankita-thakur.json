@@ -727,6 +727,13 @@
    "status": "present",
    "title": "Committee for Monitoring and Evaluation of the Implementation of the Directive Principles, Policies and Obligations of the State (Joint) - Meeting 08",
    "scope": "committee"
+  },
+  {
+   "meeting": "6238a469-5ca3-4890-b370-fd810c871431",
+   "date": "2026-12-01",
+   "status": "upcoming",
+   "title": "International Relations and Tourism Committee (IRTC) - Meeting 23",
+   "scope": "committee"
   }
  ]
 }

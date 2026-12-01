@@ -43,10 +43,10 @@
   },
   "committee": {
    "scope": "committee",
-   "percent": 82,
-   "total": 39,
+   "percent": 80,
+   "total": 40,
    "present": 32,
-   "absent": 7
+   "absent": 8
   }
  },
  "statements": [
@@ -745,6 +745,13 @@
    "date": "2026-11-25",
    "status": "present",
    "title": "Federalism Strengthening and National Concerns Committee - Meeting 353",
+   "scope": "committee"
+  },
+  {
+   "meeting": "0a90a8b1-d517-4f6e-81d9-e2531c0b28c4",
+   "date": "2026-11-30",
+   "status": "absent",
+   "title": "भोटेकोशी एवम् कालीगण्डकी करिडोर विपद् सम्बन्धी अध्ययन तथा अनुगमन संसदीय विशेष समिति - Meeting 16",
    "scope": "committee"
   }
  ]

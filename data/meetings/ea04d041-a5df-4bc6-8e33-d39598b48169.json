@@ -2,11 +2,133 @@
  "id": "ea04d041-a5df-4bc6-8e33-d39598b48169",
  "title": "Infrastructure Development Committee - Meeting 15",
  "date": "2026-11-30",
- "state": "upcoming",
+ "duration": "4 hr",
+ "start": "11:00 AM",
+ "end": "3:00 PM",
+ "state": "concluded",
  "body": "House of Representatives Committee",
- "chair": null,
+ "chair": "Ashish Gajurel",
  "agenda": "१. फोहोरमैला व्यवस्थापन विधेयक, २०८३ माथिको छलफलको तयारी सम्बन्धमा,",
  "minutes": null,
- "attendance": [],
+ "attendance": [
+  {
+   "member": "ashish-gajurel",
+   "status": "present"
+  },
+  {
+   "member": "asha-jha",
+   "status": "absent"
+  },
+  {
+   "member": "gopal-sharma",
+   "status": "absent"
+  },
+  {
+   "member": "jayapati-rokaya",
+   "status": "present"
+  },
+  {
+   "member": "tapeshwar-yadav",
+   "status": "absent"
+  },
+  {
+   "member": "dhan-bahadur-budha",
+   "status": "absent"
+  },
+  {
+   "member": "dhanendra-karki",
+   "status": "present"
+  },
+  {
+   "member": "dharma-raj-kc",
+   "status": "present"
+  },
+  {
+   "member": "nisha-dangi",
+   "status": "absent"
+  },
+  {
+   "member": "nita-ghatani",
+   "status": "absent"
+  },
+  {
+   "member": "purna-prasad-limbu",
+   "status": "absent"
+  },
+  {
+   "member": "prakash-gautam",
+   "status": "present"
+  },
+  {
+   "member": "pradip-bista",
+   "status": "present"
+  },
+  {
+   "member": "bharat-kumar-swar",
+   "status": "absent"
+  },
+  {
+   "member": "manju-bhusal",
+   "status": "present"
+  },
+  {
+   "member": "md-firdaush-alam",
+   "status": "present"
+  },
+  {
+   "member": "yeshodha-kumari",
+   "status": "absent"
+  },
+  {
+   "member": "raj-kishor-mahato-koiri",
+   "status": "present"
+  },
+  {
+   "member": "raju-nath-pandey",
+   "status": "absent"
+  },
+  {
+   "member": "rajendra-kumar-rai",
+   "status": "absent"
+  },
+  {
+   "member": "ramakanth-prasad-chaurasiya",
+   "status": "absent"
+  },
+  {
+   "member": "bashana-thapa",
+   "status": "absent"
+  },
+  {
+   "member": "shri-ram-neupane",
+   "status": "absent"
+  },
+  {
+   "member": "sunil-kc",
+   "status": "present"
+  },
+  {
+   "member": "shristi-bhattarai",
+   "status": "present"
+  },
+  {
+   "member": "ram-lama",
+   "status": "present"
+  },
+  {
+   "member": "balendra-shah",
+   "status": "absent"
+  },
+  {
+   "member": "biraj-bhakta-shrestha",
+   "status": "absent"
+  },
+  {
+   "member": "sunil-lamsal",
+   "status": "absent"
+  }
+ ],
+ "present": 12,
+ "members": 29,
  "recording": null
 }
