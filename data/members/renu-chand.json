@@ -36,8 +36,8 @@
   "committee": {
    "scope": "committee",
    "percent": 80,
-   "total": 40,
-   "present": 32,
+   "total": 41,
+   "present": 33,
    "absent": 8
   }
  },
@@ -735,6 +735,13 @@
    "date": "2026-11-03",
    "status": "present",
    "title": "Committee for Legislation Management - Meeting 787",
+   "scope": "committee"
+  },
+  {
+   "meeting": "affc7d17-d0c3-43aa-9bd8-fe7a91bb9134",
+   "date": "2026-11-19",
+   "status": "present",
+   "title": "Committee for Legislation Management - Meeting 788",
    "scope": "committee"
   }
  ]

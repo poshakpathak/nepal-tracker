@@ -39,10 +39,10 @@
   },
   "committee": {
    "scope": "committee",
-   "percent": 37,
-   "total": 41,
+   "percent": 36,
+   "total": 42,
    "present": 15,
-   "absent": 26
+   "absent": 27
   }
  },
  "statements": [
@@ -734,6 +734,13 @@
    "date": "2026-11-04",
    "status": "absent",
    "title": "Task Consultation Subcommittee - Meeting 31",
+   "scope": "committee"
+  },
+  {
+   "meeting": "affc7d17-d0c3-43aa-9bd8-fe7a91bb9134",
+   "date": "2026-11-19",
+   "status": "absent",
+   "title": "Committee for Legislation Management - Meeting 788",
    "scope": "committee"
   }
  ]

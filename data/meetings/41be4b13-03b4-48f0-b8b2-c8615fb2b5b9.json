@@ -1,0 +1,34 @@
+{
+ "id": "41be4b13-03b4-48f0-b8b2-c8615fb2b5b9",
+ "title": "International relation and national - Meeting 6",
+ "date": "2026-11-27",
+ "duration": "1 hr 50 min",
+ "start": "11:00 AM",
+ "end": "12:50 PM",
+ "state": "concluded",
+ "body": "National Assembly Committee",
+ "chair": "Jayanti Devi Rai",
+ "agenda": "सुस्ता लगायतको विषयमा छलफल",
+ "minutes": null,
+ "attendance": [
+  {
+   "member": "bishnu-kumari-sapkota",
+   "status": "present"
+  },
+  {
+   "member": "durga-kumari-gurung",
+   "status": "present"
+  },
+  {
+   "member": "narayan-dutta-mishra",
+   "status": "absent"
+  },
+  {
+   "member": "lalit-jung-shahi",
+   "status": "present"
+  }
+ ],
+ "present": 3,
+ "members": 4,
+ "recording": null
+}

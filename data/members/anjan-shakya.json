@@ -40,8 +40,8 @@
   "committee": {
    "scope": "committee",
    "percent": 94,
-   "total": 49,
-   "present": 46,
+   "total": 50,
+   "present": 47,
    "absent": 3
   }
  },
@@ -768,6 +768,13 @@
    "date": "2026-11-04",
    "status": "present",
    "title": "Committee for Monitoring and Evaluation of the Implementation of the Directive Principles, Policies and Obligations of the State (Joint) - Meeting 08",
+   "scope": "committee"
+  },
+  {
+   "meeting": "affc7d17-d0c3-43aa-9bd8-fe7a91bb9134",
+   "date": "2026-11-19",
+   "status": "present",
+   "title": "Committee for Legislation Management - Meeting 788",
    "scope": "committee"
   }
  ]

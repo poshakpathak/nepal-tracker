@@ -39,10 +39,10 @@
   },
   "committee": {
    "scope": "committee",
-   "percent": 89,
-   "total": 63,
+   "percent": 88,
+   "total": 64,
    "present": 56,
-   "absent": 7
+   "absent": 8
   }
  },
  "statements": [
@@ -928,6 +928,13 @@
    "date": "2026-11-07",
    "status": "absent",
    "title": "Parliamentary Hearing Committee (Joint) - Meeting 28",
+   "scope": "committee"
+  },
+  {
+   "meeting": "affc7d17-d0c3-43aa-9bd8-fe7a91bb9134",
+   "date": "2026-11-19",
+   "status": "absent",
+   "title": "Committee for Legislation Management - Meeting 788",
    "scope": "committee"
   }
  ]

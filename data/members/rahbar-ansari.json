@@ -31,10 +31,10 @@
   },
   "committee": {
    "scope": "committee",
-   "percent": 87,
+   "percent": 93,
    "total": 15,
-   "present": 13,
-   "absent": 2
+   "present": 14,
+   "absent": 1
   }
  },
  "statements": [
@@ -655,7 +655,7 @@
   {
    "meeting": "7b99d886-c220-47c6-9dbd-a86abc7bd9b0",
    "date": "2026-09-10",
-   "status": "absent",
+   "status": "present",
    "title": "Industry, Commerce, Labour and Consumer Welfare Committee - Meeting 18",
    "scope": "committee"
   },

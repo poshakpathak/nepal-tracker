@@ -35,9 +35,9 @@
   },
   "committee": {
    "scope": "committee",
-   "percent": 90,
-   "total": 21,
-   "present": 19,
+   "percent": 91,
+   "total": 22,
+   "present": 20,
    "absent": 2
   }
  },
@@ -904,7 +904,7 @@
   {
    "meeting": "6238a469-5ca3-4890-b370-fd810c871431",
    "date": "2026-12-01",
-   "status": "upcoming",
+   "status": "present",
    "title": "International Relations and Tourism Committee (IRTC) - Meeting 23",
    "scope": "committee"
   }

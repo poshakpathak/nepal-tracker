@@ -35,10 +35,10 @@
   },
   "committee": {
    "scope": "committee",
-   "percent": 63,
-   "total": 24,
+   "percent": 60,
+   "total": 25,
    "present": 15,
-   "absent": 9
+   "absent": 10
   }
  },
  "statements": [
@@ -622,6 +622,20 @@
    "date": "2026-11-25",
    "status": "absent",
    "title": "Federalism Strengthening and National Concerns Committee - Meeting 353",
+   "scope": "committee"
+  },
+  {
+   "meeting": "41be4b13-03b4-48f0-b8b2-c8615fb2b5b9",
+   "date": "2026-11-27",
+   "status": "absent",
+   "title": "International relation and national - Meeting 6",
+   "scope": "committee"
+  },
+  {
+   "meeting": "fcd44bce-2122-4ac4-92df-ee93bcf25eff",
+   "date": "2026-12-02",
+   "status": "upcoming",
+   "title": "International relation and national - Meeting 7",
    "scope": "committee"
   }
  ]
