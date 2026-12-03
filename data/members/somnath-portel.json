@@ -40,8 +40,8 @@
   "committee": {
    "scope": "committee",
    "percent": 93,
-   "total": 27,
-   "present": 25,
+   "total": 28,
+   "present": 26,
    "absent": 2
   }
  },
@@ -685,13 +685,6 @@
    "date": "2026-12-02",
    "status": "present",
    "title": "Public Policy and Delegated Legislation Committee - Meeting 356",
-   "scope": "committee"
-  },
-  {
-   "meeting": "f4ad8bb7-58b7-4504-9e4d-be6956a2328d",
-   "date": "2026-12-02",
-   "status": "upcoming",
-   "title": "भोटेकोशी एवम् कालीगण्डकी करिडोर विपद् सम्बन्धी अध्ययन तथा अनुगमन संसदीय विशेष समिति - Meeting 17",
    "scope": "committee"
   }
  ]

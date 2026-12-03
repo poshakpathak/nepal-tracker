@@ -35,10 +35,10 @@
   },
   "committee": {
    "scope": "committee",
-   "percent": 9,
-   "total": 11,
+   "percent": 8,
+   "total": 12,
    "present": 1,
-   "absent": 10
+   "absent": 11
   }
  },
  "statements": [],
@@ -501,7 +501,7 @@
   {
    "meeting": "0ee0e9d0-3b41-4bb6-acaf-b62896b47d8a",
    "date": "2026-12-02",
-   "status": "upcoming",
+   "status": "absent",
    "title": "Public Policy and Delegated Legislation Committee - Meeting 356",
    "scope": "committee"
   }

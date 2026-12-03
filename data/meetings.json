@@ -1,11 +1,36 @@
 [
  {
+  "id": "2c20dd9a-04dd-478b-ade3-68ffbfc84618",
+  "title": "Agriculture and Natural Resources Committee - Meeting 18",
+  "date": "2026-12-07",
+  "state": "upcoming",
+  "body": "House of Representatives Committee",
+  "chair": null,
+  "agenda": "राष्ट्रिय कृषि नीति, २०८३ का नीतिगत व्यवस्था, कृषि इञ्जिनियरिङ्ग, कृषि प्रविधि तथा कृषि क्षेत्रमा जलवायु परिवर्तनको प्रभाव र नीति कार्यान्वयनका सम्बन्धमा विषयगत विज्ञहरुसँग छलफल",
+  "minutes": null,
+  "recording": null
+ },
+ {
+  "id": "a8cefff8-537c-434a-9145-a257b2ddb002",
+  "title": "Infrastructure Development Committee - Meeting 16",
+  "date": "2026-12-07",
+  "state": "upcoming",
+  "body": "House of Representatives Committee",
+  "chair": null,
+  "agenda": "१. फोहोरमैला व्यवस्थापन विधेयक, २०८३ माथि सैद्धान्तिक छलफल,",
+  "minutes": null,
+  "recording": null
+ },
+ {
   "id": "bada4f42-01b4-41cd-a703-cef63e2f6e07",
   "title": "हिमालमा जलवायु परिवर्तनको प्रभाव, जलवायु न्याय तथा भोटेकोशी-त्रिशुली विपद्सम्बन्धी संसदीय विशेष समिति - Meeting 10",
   "date": "2026-12-03",
-  "state": "upcoming",
+  "duration": "5 hr",
+  "start": "11:00 AM",
+  "end": "4:00 PM",
+  "state": "concluded",
   "body": "Special Committee",
-  "chair": null,
+  "chair": "Ganesh Parajuli",
   "agenda": "बैठकको कार्यसूची:",
   "minutes": null,
   "recording": null
@@ -101,6 +126,22 @@
   "recording": null
  },
  {
+  "id": "afa882ee-f772-46d5-b26d-7f6abf669099",
+  "title": "Sub-committee for the Study and Recommendation on Gender-Discriminatory and Derogatory Terminologies - Meeting 1",
+  "date": "2026-11-27",
+  "duration": "1 hr",
+  "start": "1:00 PM",
+  "end": "2:00 PM",
+  "state": "concluded",
+  "body": "House of Representatives Committee",
+  "chair": "Aakriti Awasthi",
+  "agenda": "Agenda not available yet",
+  "minutes": null,
+  "present": 4,
+  "members": 5,
+  "recording": null
+ },
+ {
   "id": "41be4b13-03b4-48f0-b8b2-c8615fb2b5b9",
   "title": "International relation and national - Meeting 6",
   "date": "2026-11-27",
@@ -146,6 +187,22 @@
   "minutes": null,
   "present": 3,
   "members": 5,
+  "recording": null
+ },
+ {
+  "id": "877c3b97-4fc6-42bf-adb1-71fb639e7218",
+  "title": "Women and Social Affairs Committee - Meeting 24",
+  "date": "2026-11-25",
+  "duration": "2 hr",
+  "start": "2:00 PM",
+  "end": "4:00 PM",
+  "state": "concluded",
+  "body": "House of Representatives Committee",
+  "chair": "Aakriti Awasthi",
+  "agenda": "समितिमा दफावार छलफलका लागि प्राप्त मानव बेचबिखन तथा ओसारपसार (नियन्त्रण) (पहिलो संशोधन) विधेयक, २०८३ मा दफावार छलफल।",
+  "minutes": null,
+  "present": 15,
+  "members": 22,
   "recording": null
  },
  {

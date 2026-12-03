@@ -1,0 +1,38 @@
+{
+ "id": "afa882ee-f772-46d5-b26d-7f6abf669099",
+ "title": "Sub-committee for the Study and Recommendation on Gender-Discriminatory and Derogatory Terminologies - Meeting 1",
+ "date": "2026-11-27",
+ "duration": "1 hr",
+ "start": "1:00 PM",
+ "end": "2:00 PM",
+ "state": "concluded",
+ "body": "House of Representatives Committee",
+ "chair": "Aakriti Awasthi",
+ "agenda": "Agenda not available yet",
+ "minutes": null,
+ "attendance": [
+  {
+   "member": "ashuda-kumari-baral",
+   "status": "present"
+  },
+  {
+   "member": "gyanu-poudyal",
+   "status": "present"
+  },
+  {
+   "member": "khem-raj-koirala",
+   "status": "present"
+  },
+  {
+   "member": "shahjan-khatun",
+   "status": "present"
+  },
+  {
+   "member": "parbati-bk",
+   "status": "absent"
+  }
+ ],
+ "present": 4,
+ "members": 5,
+ "recording": null
+}

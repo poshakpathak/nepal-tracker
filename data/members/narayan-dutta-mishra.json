@@ -35,10 +35,10 @@
   },
   "committee": {
    "scope": "committee",
-   "percent": 60,
-   "total": 25,
+   "percent": 58,
+   "total": 26,
    "present": 15,
-   "absent": 10
+   "absent": 11
   }
  },
  "statements": [
@@ -634,7 +634,7 @@
   {
    "meeting": "fcd44bce-2122-4ac4-92df-ee93bcf25eff",
    "date": "2026-12-02",
-   "status": "upcoming",
+   "status": "absent",
    "title": "International relation and national - Meeting 7",
    "scope": "committee"
   }

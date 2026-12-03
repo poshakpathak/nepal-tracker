@@ -39,9 +39,9 @@
   },
   "committee": {
    "scope": "committee",
-   "percent": 46,
-   "total": 13,
-   "present": 6,
+   "percent": 50,
+   "total": 14,
+   "present": 7,
    "absent": 7
   }
  },

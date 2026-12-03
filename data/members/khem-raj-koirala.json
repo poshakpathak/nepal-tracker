@@ -35,9 +35,9 @@
   },
   "committee": {
    "scope": "committee",
-   "percent": 67,
-   "total": 12,
-   "present": 8,
+   "percent": 71,
+   "total": 14,
+   "present": 10,
    "absent": 4
   }
  },
@@ -646,6 +646,20 @@
    "date": "2026-11-24",
    "status": "present",
    "title": "Women and Social Affairs Committee - Meeting 23",
+   "scope": "committee"
+  },
+  {
+   "meeting": "877c3b97-4fc6-42bf-adb1-71fb639e7218",
+   "date": "2026-11-25",
+   "status": "present",
+   "title": "Women and Social Affairs Committee - Meeting 24",
+   "scope": "committee"
+  },
+  {
+   "meeting": "afa882ee-f772-46d5-b26d-7f6abf669099",
+   "date": "2026-11-27",
+   "status": "present",
+   "title": "Sub-committee for the Study and Recommendation on Gender-Discriminatory and Derogatory Terminologies - Meeting 1",
    "scope": "committee"
   }
  ]

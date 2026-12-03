@@ -35,9 +35,9 @@
   },
   "committee": {
    "scope": "committee",
-   "percent": 85,
-   "total": 13,
-   "present": 11,
+   "percent": 86,
+   "total": 14,
+   "present": 12,
    "absent": 2
   }
  },
@@ -680,6 +680,13 @@
    "date": "2026-11-24",
    "status": "present",
    "title": "Women and Social Affairs Committee - Meeting 23",
+   "scope": "committee"
+  },
+  {
+   "meeting": "877c3b97-4fc6-42bf-adb1-71fb639e7218",
+   "date": "2026-11-25",
+   "status": "present",
+   "title": "Women and Social Affairs Committee - Meeting 24",
    "scope": "committee"
   }
  ]
