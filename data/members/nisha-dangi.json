@@ -35,10 +35,10 @@
   },
   "committee": {
    "scope": "committee",
-   "percent": 33,
-   "total": 18,
+   "percent": 32,
+   "total": 19,
    "present": 6,
-   "absent": 12
+   "absent": 13
   }
  },
  "statements": [
@@ -701,7 +701,7 @@
   {
    "meeting": "bada4f42-01b4-41cd-a703-cef63e2f6e07",
    "date": "2026-12-03",
-   "status": "upcoming",
+   "status": "absent",
    "title": "हिमालमा जलवायु परिवर्तनको प्रभाव, जलवायु न्याय तथा भोटेकोशी-त्रिशुली विपद्सम्बन्धी संसदीय विशेष समिति - Meeting 10",
    "scope": "committee"
   }

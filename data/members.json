@@ -170,10 +170,10 @@
    },
    "committee": {
     "scope": "committee",
-    "percent": 79,
-    "total": 19,
+    "percent": 75,
+    "total": 20,
     "present": 15,
-    "absent": 4
+    "absent": 5
    }
   },
   "statements": 1,
@@ -706,10 +706,10 @@
    },
    "committee": {
     "scope": "committee",
-    "percent": 81,
-    "total": 31,
+    "percent": 78,
+    "total": 32,
     "present": 25,
-    "absent": 6
+    "absent": 7
    }
   },
   "statements": 1,
@@ -1196,10 +1196,10 @@
    },
    "committee": {
     "scope": "committee",
-    "percent": 89,
-    "total": 18,
-    "present": 16,
-    "absent": 2
+    "percent": 86,
+    "total": 22,
+    "present": 19,
+    "absent": 3
    }
   },
   "statements": 29,
@@ -2830,10 +2830,10 @@
    },
    "committee": {
     "scope": "committee",
-    "percent": 56,
-    "total": 27,
+    "percent": 54,
+    "total": 28,
     "present": 15,
-    "absent": 12
+    "absent": 13
    }
   },
   "statements": 5,
@@ -3014,10 +3014,10 @@
    },
    "committee": {
     "scope": "committee",
-    "percent": 23,
-    "total": 40,
+    "percent": 22,
+    "total": 41,
     "present": 9,
-    "absent": 31
+    "absent": 32
    }
   },
   "statements": 8,
@@ -3358,10 +3358,10 @@
    },
    "committee": {
     "scope": "committee",
-    "percent": 75,
-    "total": 24,
+    "percent": 72,
+    "total": 25,
     "present": 18,
-    "absent": 6
+    "absent": 7
    }
   },
   "statements": 3,
@@ -3534,10 +3534,10 @@
    },
    "committee": {
     "scope": "committee",
-    "percent": 88,
-    "total": 24,
+    "percent": 84,
+    "total": 25,
     "present": 21,
-    "absent": 3
+    "absent": 4
    }
   },
   "statements": 15,
@@ -6924,8 +6924,8 @@
    "committee": {
     "scope": "committee",
     "percent": 95,
-    "total": 40,
-    "present": 38,
+    "total": 44,
+    "present": 42,
     "absent": 2
    }
   },
@@ -7227,9 +7227,9 @@
    "committee": {
     "scope": "committee",
     "percent": 71,
-    "total": 17,
-    "present": 12,
-    "absent": 5
+    "total": 21,
+    "present": 15,
+    "absent": 6
    }
   },
   "statements": 2,
@@ -7452,10 +7452,10 @@
    },
    "committee": {
     "scope": "committee",
-    "percent": 67,
-    "total": 27,
+    "percent": 64,
+    "total": 28,
     "present": 18,
-    "absent": 9
+    "absent": 10
    }
   },
   "statements": 1,
@@ -7590,10 +7590,10 @@
    },
    "committee": {
     "scope": "committee",
-    "percent": 42,
-    "total": 24,
+    "percent": 40,
+    "total": 25,
     "present": 10,
-    "absent": 14
+    "absent": 15
    }
   },
   "statements": 1,
@@ -8103,10 +8103,10 @@
    },
    "committee": {
     "scope": "committee",
-    "percent": 33,
-    "total": 18,
+    "percent": 32,
+    "total": 19,
     "present": 6,
-    "absent": 12
+    "absent": 13
    }
   },
   "statements": 3,
@@ -8563,10 +8563,10 @@
    },
    "committee": {
     "scope": "committee",
-    "percent": 89,
-    "total": 45,
+    "percent": 87,
+    "total": 46,
     "present": 40,
-    "absent": 5
+    "absent": 6
    }
   },
   "statements": 17,
@@ -9640,10 +9640,10 @@
    },
    "committee": {
     "scope": "committee",
-    "percent": 85,
-    "total": 53,
+    "percent": 83,
+    "total": 54,
     "present": 45,
-    "absent": 8
+    "absent": 9
    }
   },
   "statements": 13,
@@ -10793,10 +10793,10 @@
    },
    "committee": {
     "scope": "committee",
-    "percent": 71,
-    "total": 14,
+    "percent": 67,
+    "total": 15,
     "present": 10,
-    "absent": 4
+    "absent": 5
    }
   },
   "statements": 1,
@@ -11245,10 +11245,10 @@
    },
    "committee": {
     "scope": "committee",
-    "percent": 71,
-    "total": 17,
-    "present": 12,
-    "absent": 5
+    "percent": 62,
+    "total": 21,
+    "present": 13,
+    "absent": 8
    }
   },
   "statements": 3,
@@ -11563,9 +11563,9 @@
    },
    "committee": {
     "scope": "committee",
-    "percent": 82,
-    "total": 17,
-    "present": 14,
+    "percent": 86,
+    "total": 21,
+    "present": 18,
     "absent": 3
    }
   },
@@ -11885,10 +11885,10 @@
    },
    "committee": {
     "scope": "committee",
-    "percent": 77,
-    "total": 26,
-    "present": 20,
-    "absent": 6
+    "percent": 74,
+    "total": 31,
+    "present": 23,
+    "absent": 8
    }
   },
   "statements": 13,
@@ -12571,10 +12571,10 @@
    },
    "committee": {
     "scope": "committee",
-    "percent": 27,
-    "total": 22,
+    "percent": 26,
+    "total": 23,
     "present": 6,
-    "absent": 16
+    "absent": 17
    }
   },
   "statements": 8,
@@ -12958,10 +12958,10 @@
    },
    "committee": {
     "scope": "committee",
-    "percent": 85,
-    "total": 26,
+    "percent": 81,
+    "total": 27,
     "present": 22,
-    "absent": 4
+    "absent": 5
    }
   },
   "statements": 2,
@@ -13621,9 +13621,9 @@
    },
    "committee": {
     "scope": "committee",
-    "percent": 88,
-    "total": 17,
-    "present": 15,
+    "percent": 90,
+    "total": 21,
+    "present": 19,
     "absent": 2
    }
   },

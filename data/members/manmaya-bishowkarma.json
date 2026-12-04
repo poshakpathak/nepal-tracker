@@ -36,9 +36,9 @@
   "committee": {
    "scope": "committee",
    "percent": 71,
-   "total": 17,
-   "present": 12,
-   "absent": 5
+   "total": 21,
+   "present": 15,
+   "absent": 6
   }
  },
  "statements": [
@@ -688,6 +688,34 @@
    "date": "2026-11-05",
    "status": "present",
    "title": "Law, Justice and Human Rights Committee - Meeting 19",
+   "scope": "committee"
+  },
+  {
+   "meeting": "d6b858af-958f-4822-9655-2efa2940b6a8",
+   "date": "2026-11-19",
+   "status": "present",
+   "title": "Petition Study and Recommendation Subcommittee, 2026 - Meeting 4",
+   "scope": "committee"
+  },
+  {
+   "meeting": "c866c299-1039-4b74-ab08-e4dbfe27eba8",
+   "date": "2026-11-20",
+   "status": "absent",
+   "title": "Petition Study and Recommendation Subcommittee, 2026 - Meeting 5",
+   "scope": "committee"
+  },
+  {
+   "meeting": "ca76b3c1-f33f-4ed3-9f7a-e219f400f3b7",
+   "date": "2026-11-23",
+   "status": "present",
+   "title": "Petition Study and Recommendation Subcommittee, 2026 - Meeting 6",
+   "scope": "committee"
+  },
+  {
+   "meeting": "d6e861bd-67b3-4835-924d-783fbbc1de2d",
+   "date": "2026-11-24",
+   "status": "present",
+   "title": "Petition Study and Recommendation Subcommittee, 2026 - Meeting 7",
    "scope": "committee"
   }
  ]

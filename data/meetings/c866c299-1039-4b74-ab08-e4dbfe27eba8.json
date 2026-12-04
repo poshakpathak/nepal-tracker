@@ -1,0 +1,46 @@
+{
+ "id": "c866c299-1039-4b74-ab08-e4dbfe27eba8",
+ "title": "Petition Study and Recommendation Subcommittee, 2026 - Meeting 5",
+ "date": "2026-11-20",
+ "duration": "2 hr",
+ "start": "11:00 AM",
+ "end": "1:00 PM",
+ "state": "concluded",
+ "body": "House of Representatives Committee",
+ "chair": "Samikchya Baskota",
+ "agenda": "उजुरी दर्ता नं. ४ र ६ का विषयमा छलफल,",
+ "minutes": "उजुरी दर्ता नं. ४ सँग सम्बन्धित विषयमा उजुरीकर्ताले सम्मानित सर्वोच्च अदालतको मिति २०७९/०६/२० गतेको फैसलाउपर पुनरावलोकन नगरेको देखिएको हुँदा न्यायिक निर्णयको अन्तिमताको सिद्धान्तबमोजिम यसउपर थप कारबाही गरिरहनु नपर्ने।",
+ "attendance": [
+  {
+   "member": "madhu-kumar-chaulagain",
+   "status": "present"
+  },
+  {
+   "member": "balawati-sharma",
+   "status": "present"
+  },
+  {
+   "member": "manmaya-bishowkarma",
+   "status": "absent"
+  },
+  {
+   "member": "sajida-khatun-siddqui",
+   "status": "present"
+  },
+  {
+   "member": "saraswoti-lama",
+   "status": "present"
+  },
+  {
+   "member": "susma-swranakar-dimpal",
+   "status": "present"
+  },
+  {
+   "member": "rubina-acharya",
+   "status": "absent"
+  }
+ ],
+ "present": 5,
+ "members": 7,
+ "recording": null
+}
